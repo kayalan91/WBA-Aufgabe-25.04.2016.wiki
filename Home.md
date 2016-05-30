@@ -1,4 +1,5 @@
 Welcome to the WBA-Aufgabe-25.04.2016 wiki!
+
 *1. Erklären Sie den Unterschied zwischen der Nutzung von http als transport protocol und der Nutzung als application protocol!**
 
 **2. Wenn man die Beschreibung eines Web Service als contract betrachtet: welche Informationen müssen dann in einem Überblick über den contract eines RESTful Web Service enthalten sein?**
